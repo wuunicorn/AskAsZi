@@ -76,7 +76,7 @@
 
 如果您对本隐私政策有任何疑问或建议，请联系我们：
 
-- 邮箱：wuunicorn@gmail.com
+- 邮箱：hello@u3guang.xin
 
 ## 法律合规
 
